@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  :root[data-theme="light"] {
+    color-scheme: light;
+  }
+
+  :root[data-theme="light"] body {
+    @apply bg-slate-100 text-slate-900;
+  }
+
+  :root[data-theme="light"] .bg-\[\#070b19\],
+  :root[data-theme="light"] .bg-\[\#091024\],
+  :root[data-theme="light"] .bg-\[\#0a1024\] {
+    background-color: #f8fafc !important;
+  }
+
+  :root[data-theme="light"] .bg-\[\#0e183f\],
+  :root[data-theme="light"] .bg-\[\#15264f\],
+  :root[data-theme="light"] .bg-blue-950\/20 {
+    background-color: #ffffff !important;
+  }
+
+  :root[data-theme="light"] .border-blue-800\/50,
+  :root[data-theme="light"] .border-blue-900\/30,
+  :root[data-theme="light"] .border-blue-800\/40,
+  :root[data-theme="light"] .border-blue-800\/30,
+  :root[data-theme="light"] .border-blue-700\/30 {
+    border-color: #e2e8f0 !important;
+  }
+
+  :root[data-theme="light"] .text-white {
+    color: #0f172a !important;
+  }
+
+  :root[data-theme="light"] .text-blue-100,
+  :root[data-theme="light"] .text-blue-200,
+  :root[data-theme="light"] .text-blue-300,
+  :root[data-theme="light"] .text-blue-400 {
+    color: #334155 !important;
+  }
+
+  :root[data-theme="light"] .bg-blue-900\/40,
+  :root[data-theme="light"] .bg-blue-900\/20,
+  :root[data-theme="light"] .bg-blue-600\/20,
+  :root[data-theme="light"] .bg-blue-500\/10,
+  :root[data-theme="light"] .bg-blue-600\/15,
+  :root[data-theme="light"] .bg-emerald-500\/10,
+  :root[data-theme="light"] .bg-amber-500\/15 {
+    background-color: #eff6ff !important;
+  }
+
+  :root[data-theme="light"] .bg-white\/10,
+  :root[data-theme="light"] .bg-white\/20,
+  :root[data-theme="light"] .bg-black\/40,
+  :root[data-theme="light"] .bg-black\/45,
+  :root[data-theme="light"] .bg-black\/50 {
+    background-color: rgba(255, 255, 255, 0.75) !important;
+  }
+
+  :root[data-theme="light"] .shadow-2xl,
+  :root[data-theme="light"] .shadow-xl {
+    box-shadow: 0 12px 40px rgba(15, 23, 42, 0.08) !important;
+  }
+
+  :root[data-theme="light"] .bg-blue-600.text-white,
+  :root[data-theme="light"] .bg-blue-500.text-white,
+  :root[data-theme="light"] .bg-blue-700.text-white,
+  :root[data-theme="light"] .bg-red-600.text-white,
+  :root[data-theme="light"] .bg-red-500.text-white,
+  :root[data-theme="light"] .bg-emerald-600.text-white {
+    color: #ffffff !important;
+  }
+
+  body {
+    @apply bg-[#0f172a] text-white m-0 min-h-screen font-sans;
+  }
+}
